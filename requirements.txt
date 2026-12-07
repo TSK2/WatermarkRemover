@@ -1,0 +1,4 @@
+pypdf>=5.0
+# UI: Windows 11 style theme (~100KB) and drag & drop into the window
+sv-ttk>=2.6
+tkinterdnd2>=0.4

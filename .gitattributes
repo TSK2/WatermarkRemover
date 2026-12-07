@@ -1,0 +1,8 @@
+* text=auto
+# Windows 배치/설치 스크립트는 CRLF여야 정상 동작
+*.bat text eol=crlf
+*.iss text eol=crlf
+*.sh  text eol=lf
+*.ico binary
+*.png binary
+*.pdf binary
